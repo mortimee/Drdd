@@ -1,0 +1,6 @@
+{
+  "name": "Light Bearer Hub",
+  "description": "Official website for the Light Bearer Hub Facebook community page in Kitale, featuring services, an about section, and direct phone and email contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
